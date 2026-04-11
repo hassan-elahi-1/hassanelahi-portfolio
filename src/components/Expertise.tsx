@@ -10,7 +10,7 @@ const skills = [
   { name: "Next.js", percentage: 90 },
   { name: "VEO3", percentage: 70 },
   { name: "Meta AI", percentage: 100 },
-  { name: "Canva", percentage: 100 },
+  { name: "Canva", percentage: 85 },
   { name: "Python", percentage: 80 },
   { name: "CapCut", percentage: 90 },
   { name: "YouTube", percentage: 80 },
