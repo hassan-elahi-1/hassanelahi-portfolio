@@ -75,12 +75,12 @@ const Contact = () => {
           <form onSubmit={handleSubmit} className="space-y-6">
             <div className="space-y-2">
               <label htmlFor="whatsapp" className="text-sm font-medium text-foreground">
-                Your WhatsApp Number
+                Your Name
               </label>
               <Input
                 id="whatsapp"
                 type="tel"
-                placeholder="+1 234 567 8900"
+                placeholder="John neo"
                 value={whatsappNumber}
                 onChange={(e) => setWhatsappNumber(e.target.value)}
                 required
